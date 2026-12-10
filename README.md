@@ -1,6 +1,8 @@
 # AI Productivity Fieldbook
 
-**Ten portable AI skills for personal productivity, by Rahul Krishna.** Use them when you need to apply something you read, start a task you keep putting off, make a decision, or learn from an attempt. Each skill works from your own material and gives you something you can use or check.
+**Ten open-source AI skills for personal productivity, by Rahul Krishna.** Apply what you read, start work you’ve put off, make a decision, or use a past project to forecast the next one. Each skill works from your own material. Depending on the task, you might leave with a practice card, a message ready to send, or a timeline you can check.
+
+Paste one skill into chat or install its ZIP in a compatible AI assistant. Try the same exercise with one fact changed to see how well the assistant adapts.
 
 **[Try a five-minute exercise](docs/trials/README.md)** · [Browse individual downloads](downloads/) · [Choose an assistant](docs/usage.md) · [Machine-readable catalog](skills.json)
 
