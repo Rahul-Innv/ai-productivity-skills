@@ -4,7 +4,7 @@
 
 Paste one skill into chat or install its ZIP in a compatible AI assistant. Try the same exercise with one fact changed to see how well the assistant adapts.
 
-**[Try a five-minute exercise](docs/trials/README.md)** · [Browse individual downloads](downloads/) · [Choose an assistant](docs/usage.md) · [Machine-readable catalog](skills.json)
+**[Browse all skills](docs/skills/README.md)** · [Try a five-minute exercise](docs/trials/README.md) · [Individual downloads](downloads/) · [Choose an assistant](docs/usage.md) · [Machine-readable catalog](skills.json)
 
 ## Try a forecast
 
@@ -23,18 +23,18 @@ At the previous pace, recording ends at 13:50 and editing ends at 14:25. The nar
 
 ## Choose by what you want to do
 
-| Situation | Skill and five-minute trial | What you can take away |
+| Situation | Skill page | What you can take away |
 |---|---|---|
-| I read the rule. Can I apply it tomorrow? | [Read for use](docs/trials/read-for-use.md) | A worked application or a question-and-answer card grounded in the source. |
-| I know two methods but pick the wrong one. | [Choose a method](docs/trials/choose-a-method.md) | Two contrasting cases and the cue that changes your choice. |
-| My answer looks plausible but fails a check. | [Repair a mistake](docs/trials/repair-a-mistake.md) | Corrected work and a fresh case to try before revealing its answer. |
-| I keep opening the draft and closing it. | [Start a task you keep putting off](docs/trials/start-an-avoided-task.md) | An actual first edit, sendable message, or request for missing information. |
-| This recurring task wears me out. | [Redesign draining work](docs/trials/redesign-draining-work.md) | One change to try, with a way to protect quality. |
-| Does this goal still make sense for me? | [Reconsider a goal](docs/trials/reconsider-a-goal.md) | A decision to continue, change course, defer, or stop. |
-| Two explanations imply different next steps. | [Find decision evidence](docs/trials/find-decision-evidence.md) | A feasible comparison and what you would do under each result. |
-| How long will this project really take? | [Forecast from experience](docs/trials/forecast-from-experience.md) | A forecast separating hands-on work, waiting and the next handoff. |
-| I kept my commitment, but the outcome hasn’t followed. | [Review follow-through](docs/trials/review-follow-through.md) | A factual check-in you can send or keep. |
-| Last time went differently than expected. | [Improve the next attempt](docs/trials/improve-the-next-attempt.md) | One change and a measure that could tell you whether it helped. |
+| I read the rule. Can I apply it tomorrow? | [Read for use](docs/skills/read-for-use.md) | A worked application or a question-and-answer card grounded in the source. |
+| I know two methods but pick the wrong one. | [Choose a method](docs/skills/choose-a-method.md) | Two contrasting cases and the cue that changes your choice. |
+| My answer looks plausible but fails a check. | [Repair a mistake](docs/skills/repair-a-mistake.md) | Corrected work and a fresh case to try before revealing its answer. |
+| I keep opening the draft and closing it. | [Start a task you keep putting off](docs/skills/start-an-avoided-task.md) | An actual first edit, sendable message, or request for missing information. |
+| This recurring task wears me out. | [Redesign draining work](docs/skills/redesign-draining-work.md) | One change to try, with a way to protect quality. |
+| Does this goal still make sense for me? | [Reconsider a goal](docs/skills/reconsider-a-goal.md) | A decision to continue, change course, defer, or stop. |
+| Two explanations imply different next steps. | [Find decision evidence](docs/skills/find-decision-evidence.md) | A feasible comparison and what you would do under each result. |
+| How long will this project really take? | [Forecast from experience](docs/skills/forecast-from-experience.md) | A forecast separating hands-on work, waiting and the next handoff. |
+| I kept my commitment, but the outcome hasn’t followed. | [Review follow-through](docs/skills/review-follow-through.md) | A factual check-in you can send or keep. |
+| Last time went differently than expected. | [Improve the next attempt](docs/skills/improve-the-next-attempt.md) | One change and a measure that could tell you whether it helped. |
 
 ## Use a skill
 

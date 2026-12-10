@@ -166,7 +166,7 @@ def verify(directory, sources):
             linked_path(f"{slug}.md", match.group(2), set())
 
 
-def catalog_content(sources):
+def catalog_entries(sources):
     skills = []
     for slug, files in sources.items():
         metadata, body = parse_entry(slug, files["SKILL.md"].decode("utf-8"))
@@ -175,17 +175,57 @@ def catalog_content(sources):
             "name": slug,
             "title": title,
             "description": metadata["description"],
+            "page": f"docs/skills/{slug}.md",
             "instructions": f"skills/{slug}/SKILL.md",
             "trial": f"docs/trials/{slug}.md",
             "chat": f"downloads/{slug}.md",
             "zip": f"downloads/{slug}.zip",
         })
-    return (json.dumps({"skills": skills}, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    return skills
+
+
+def reader_pages(skills):
+    index = ["# Fieldbook skill library", "",
+             "Choose a skill for your task. Each page includes an example to try, "
+             "a complete edition to paste into chat, and a ZIP for a compatible assistant.", "",
+             "| Skill | Example to try |", "| --- | --- |"]
+    pages = {}
+    for skill in skills:
+        slug, title = skill["name"], skill["title"]
+        filename = f"{slug}.md"
+        require(filename.casefold() != "readme.md", f"{slug}: this name is reserved for the library index")
+        trial = (ROOT / skill["trial"]).read_text(encoding="utf-8")
+        heading = re.search(r"^# (.+)$", trial, re.MULTILINE)
+        prompt = re.search(r"^>[^\n]*(?:\n>[^\n]*)*", trial, re.MULTILINE)
+        require(heading and prompt and prompt.group().strip("> \t\n"),
+                f"{skill['trial']}: include a title and a blockquoted opening prompt")
+        example = heading.group(1).strip()
+        index.append(f"| [{title.replace('|', '&#124;')}]({filename}) | {example.replace('|', '&#124;')} |")
+        source = f"../../skills/{slug}"
+        page = [
+            f"# {title}", skill["description"],
+            f"Copy the [chat edition](../../{skill['chat']}) into a fresh conversation, "
+            f"or [download the skill ZIP](../../{skill['zip']}?raw=true) and "
+            "[install it in your assistant](../usage.md).",
+            f"## Try it · {example}",
+            "Send this prompt with the skill loaded, or describe your own situation.",
+            prompt.group(),
+            f"[Continue the five-minute trial](../../{skill['trial']}) to change a detail and check the response.",
+            "## Explore the skill",
+            f"- [Skill instructions](../../{skill['instructions']})\n"
+            f"- [Worked examples and practice cases]({source}/references/practice.md)\n"
+            f"- [Sources and limits]({source}/references/evidence.md)",
+            "[Browse all Fieldbook skills](README.md)",
+        ]
+        pages[filename] = ("\n\n".join(page) + "\n").encode("utf-8")
+    index.extend(["", "[Back to the Fieldbook](../../README.md)", ""])
+    pages["README.md"] = "\n".join(index).encode("utf-8")
+    return pages
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--verify", action="store_true", help="check the committed downloads and catalog without rebuilding")
+    parser.add_argument("--verify", action="store_true", help="check downloads, catalog and reader pages without rebuilding")
     args = parser.parse_args()
     license_bytes = (ROOT / "LICENSE").read_bytes()
     sources = {}
@@ -202,10 +242,22 @@ def main():
     require(not DIST.is_symlink(), "downloads must be a local directory")
     catalog = ROOT / "skills.json"
     require(not catalog.is_symlink(), "skills.json must be a local file")
-    index_bytes = catalog_content(sources)
+    entries = catalog_entries(sources)
+    index_bytes = (json.dumps({"skills": entries}, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    pages = reader_pages(entries)
+    page_dir = ROOT / "docs" / "skills"
+    require(not page_dir.is_symlink(), f"{page_dir}: expected a local directory")
+    existing = set()
+    if page_dir.exists():
+        for page in page_dir.iterdir():
+            require(page.is_file() and not page.is_symlink(), f"{page}: expected a regular file")
+            existing.add(page.name)
+    require(not (existing - pages.keys()), f"{page_dir}: unexpected files {sorted(existing - pages.keys())}")
     if args.verify:
         verify(DIST, sources)
         require(catalog.read_bytes() == index_bytes, "skills.json differs from the source skills")
+        for name, content in pages.items():
+            require(name in existing and (page_dir / name).read_bytes() == content, f"{name}: missing or stale reader page")
     else:
         DIST.mkdir(exist_ok=True)
         with tempfile.TemporaryDirectory(dir=ROOT, prefix=".fieldbook-build-") as tmp:
@@ -213,7 +265,7 @@ def main():
             for slug, files in sources.items():
                 write_zip(staged / f"{slug}.zip", slug, files)
                 (staged / f"{slug}.md").write_bytes(conversation_copy(slug, files))
-            (staged / "SHA256SUMS").write_text(checksum_manifest(staged), encoding="utf-8")
+            (staged / "SHA256SUMS").write_bytes(checksum_manifest(staged).encode("utf-8"))
             verify(staged, sources)
             extras = {p.name for p in DIST.iterdir()} - {p.name for p in staged.iterdir()}
             require(not extras, f"Move unrelated or obsolete files out of downloads and rebuild: {sorted(extras)}")
@@ -222,8 +274,13 @@ def main():
             staged_index = staged / "skills.json"
             staged_index.write_bytes(index_bytes)
             os.replace(staged_index, catalog)
+            page_dir.mkdir(exist_ok=True)
+            for name, content in pages.items():
+                (staged / name).write_bytes(content)
+                os.replace(staged / name, page_dir / name)
         verify(DIST, sources)
-    print(f"Verified {len(sources)} skill ZIPs, {len(sources)} conversation copies, SHA256SUMS and skills.json.")
+    print(f"Verified {len(sources)} skill ZIPs and conversation copies, SHA256SUMS and skills.json. "
+          f"{'Verified' if args.verify else 'Built'} {len(sources)} reader pages and the library index.")
 
 
 if __name__ == "__main__":
