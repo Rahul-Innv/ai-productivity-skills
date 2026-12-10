@@ -1,6 +1,6 @@
 # What has been tested
 
-The downloads passed structural checks, and four command-line applications discovered all ten native skills. Whether a person learns a technique or completes a task still depends on the interaction. The [reader trials](trials/README.md) let you inspect an actual reply on a case with a changed condition.
+The first ten skills passed structural download checks, and four command-line applications discovered all ten native packages. Whether a person learns a technique or completes a task still depends on the interaction. The [reader trials](trials/README.md) let you inspect an actual reply on a case with a changed condition.
 
 ## File integrity and discovery
 

@@ -1,6 +1,6 @@
 # AI Productivity Fieldbook
 
-**Ten open-source AI skills for personal productivity, by Rahul Krishna.** Apply what you read, start work you’ve put off, make a decision, or use a past project to forecast the next one. Each skill works from your own material. Depending on the task, you might leave with a practice card, a message ready to send, or a timeline you can check.
+**A growing library of open-source AI skills for personal productivity, by [Rahul Krishna](https://github.com/Rahul-Innv).** The first ten help you apply what you read, start work you’ve put off, make a decision, or use a past project to forecast the next one. Each skill works from your own material. Depending on the task, you might leave with a practice card, a message ready to send, or a timeline you can check.
 
 Paste one skill into chat or install its ZIP in a compatible AI assistant. Try the same exercise with one fact changed to see how well the assistant adapts.
 
@@ -51,6 +51,6 @@ A repository-aware agent can select an entry from [skills.json](skills.json) and
 
 ## Evidence and releases
 
-All ten source packages are available here. Formal releases are versioned one skill at a time. The skills include sources, worked examples, and limits. Simulations measured what assistants produced. The review guide lets you test usefulness on your own work. [Evaluation results](docs/evaluation.md) · [Tagged releases](https://github.com/Rahul-Innv/ai-productivity-skills/releases) · [MIT license](LICENSE)
+Each skill has its own source folder and downloads. Formal releases are versioned one skill at a time. The skills include sources, worked examples, and limits. Simulations measured what assistants produced. The review guide lets you test usefulness on your own work. [Evaluation results](docs/evaluation.md) · [Tagged releases](https://github.com/Rahul-Innv/ai-productivity-skills/releases) · [MIT license](LICENSE)
 
-If a skill helped you, you can **Star** the repository to find it again. **Fork** it if you want to adapt the exercises or maintain your own version. Feedback about what you tried and what changed is welcome. Please use a redacted or invented example in a public issue. [Share feedback](https://github.com/Rahul-Innv/ai-productivity-skills/issues)
+If a skill helped you, you can **Star** the repository to find it again. **Fork** it if you want to adapt the exercises or maintain your own version. To suggest a new skill, describe a task the current collection misses and what a useful result would look like. To give feedback on an existing skill, share what you tried and what changed. Use a redacted or invented example in a public issue. [Share feedback](https://github.com/Rahul-Innv/ai-productivity-skills/issues)

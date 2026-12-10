@@ -37,4 +37,4 @@ Claude's web app documents upload of a ZIP containing a skill folder. Native ski
 
 From a clone of the repository, `python3 tools/build.py --verify` checks the committed downloads, SHA-256 manifest, and machine-readable [catalog](../skills.json) against the source. Run `python3 tools/build.py` after editing a source skill to regenerate them. Both commands use the Python standard library. Native discovery and quality of replies are different tests. [Evaluation summary](evaluation.md)
 
-The ten skills are available from this collection. When an official versioned release is made, it covers one skill at a time using a tag such as `read-for-use-v0.1.0`. That is a naming example, not a release announcement.
+To add a skill to your own copy, follow an existing folder in `skills/`, add its matching reader trial in `docs/trials/`, and link the trial from the README and trial index. The build discovers the folder and generates its downloads and catalog entry. Official versioned releases cover one skill at a time, with tags such as `read-for-use-v0.1.0`.
