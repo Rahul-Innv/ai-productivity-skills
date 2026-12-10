@@ -1,0 +1,94 @@
+{
+  "skills": [
+    {
+      "name": "choose-a-method",
+      "title": "Choose a method",
+      "description": "Practice recognizing which familiar method fits when cases look alike. Use when a person can follow a worked example yet struggles to select the approach on a new problem.",
+      "instructions": "skills/choose-a-method/SKILL.md",
+      "trial": "docs/trials/choose-a-method.md",
+      "chat": "downloads/choose-a-method.md",
+      "zip": "downloads/choose-a-method.zip"
+    },
+    {
+      "name": "find-decision-evidence",
+      "title": "Find decision evidence",
+      "description": "Help someone facing a choice identify which missing observation could change their action, compare plausible explanations, and decide when to stop searching. Use when they are stuck researching or considering an uncertain option.",
+      "instructions": "skills/find-decision-evidence/SKILL.md",
+      "trial": "docs/trials/find-decision-evidence.md",
+      "chat": "downloads/find-decision-evidence.md",
+      "zip": "downloads/find-decision-evidence.zip"
+    },
+    {
+      "name": "forecast-from-experience",
+      "title": "Forecast from experience",
+      "description": "Estimate effort and calendar time for a project using actual outcomes of comparable work, recurring delay mechanisms, and evidence that conditions have changed. Use when a person is planning a completion date or revising a forecast.",
+      "instructions": "skills/forecast-from-experience/SKILL.md",
+      "trial": "docs/trials/forecast-from-experience.md",
+      "chat": "downloads/forecast-from-experience.md",
+      "zip": "downloads/forecast-from-experience.zip"
+    },
+    {
+      "name": "improve-the-next-attempt",
+      "title": "Improve the next attempt",
+      "description": "Review a completed attempt against its original aim, distinguish observed events from explanations, and design one change to test on the next attempt. Use after a presentation, practice session, team task, or everyday activity when the person wants to learn from what happened.",
+      "instructions": "skills/improve-the-next-attempt/SKILL.md",
+      "trial": "docs/trials/improve-the-next-attempt.md",
+      "chat": "downloads/improve-the-next-attempt.md",
+      "zip": "downloads/improve-the-next-attempt.zip"
+    },
+    {
+      "name": "read-for-use",
+      "title": "Read for use",
+      "description": "Help a reader use a passage to do something specific, such as follow a procedure, explain a mechanism, evaluate a claim or look up a rule. Use when a text seems clear but its application is uncertain.",
+      "instructions": "skills/read-for-use/SKILL.md",
+      "trial": "docs/trials/read-for-use.md",
+      "chat": "downloads/read-for-use.md",
+      "zip": "downloads/read-for-use.zip"
+    },
+    {
+      "name": "reconsider-a-goal",
+      "title": "Reconsider a goal",
+      "description": "Help someone decide whether to keep pursuing a goal, change their approach or scope, defer it, or stop. Use when the aim, the current method, a tradeoff, or an obligation is in question.",
+      "instructions": "skills/reconsider-a-goal/SKILL.md",
+      "trial": "docs/trials/reconsider-a-goal.md",
+      "chat": "downloads/reconsider-a-goal.md",
+      "zip": "downloads/reconsider-a-goal.zip"
+    },
+    {
+      "name": "redesign-draining-work",
+      "title": "Redesign draining work",
+      "description": "Help someone change how a recurring task is done when repetition, little choice, isolation, weak feedback, or excessive demands make it draining. Design a small trial with a quality check or help negotiate a structural change.",
+      "instructions": "skills/redesign-draining-work/SKILL.md",
+      "trial": "docs/trials/redesign-draining-work.md",
+      "chat": "downloads/redesign-draining-work.md",
+      "zip": "downloads/redesign-draining-work.zip"
+    },
+    {
+      "name": "repair-a-mistake",
+      "title": "Repair a mistake",
+      "description": "Help someone correct a specific error and try the same principle on a new case. Use when an attempt, expected result or checkable example can reveal what needs practice.",
+      "instructions": "skills/repair-a-mistake/SKILL.md",
+      "trial": "docs/trials/repair-a-mistake.md",
+      "chat": "downloads/repair-a-mistake.md",
+      "zip": "downloads/repair-a-mistake.zip"
+    },
+    {
+      "name": "review-follow-through",
+      "title": "Review follow-through",
+      "description": "Help someone choose a useful check-in for a goal, distinguish doubts about the goal or their ability from a specific progress gap, and review actions separately from outcomes. Use when someone asks for accountability or returns to a previous commitment.",
+      "instructions": "skills/review-follow-through/SKILL.md",
+      "trial": "docs/trials/review-follow-through.md",
+      "chat": "downloads/review-follow-through.md",
+      "zip": "downloads/review-follow-through.zip"
+    },
+    {
+      "name": "start-an-avoided-task",
+      "title": "Start a task you keep putting off",
+      "description": "Help someone who keeps putting off a specific task identify what happened at their last attempted start and make a useful first contribution. Use for a stuck start, a missing prerequisite, or a recurring detour.",
+      "instructions": "skills/start-an-avoided-task/SKILL.md",
+      "trial": "docs/trials/start-an-avoided-task.md",
+      "chat": "downloads/start-an-avoided-task.md",
+      "zip": "downloads/start-an-avoided-task.zip"
+    }
+  ]
+}

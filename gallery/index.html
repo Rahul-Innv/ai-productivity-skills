@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="description" content="Try ten illustrated examples from the AI Productivity Fieldbook. Change a condition and see how the decision changes."><title>AI Productivity Fieldbook · The skills in practice</title>
+<style>
+:root {
+  --paper:#f9f7ef;
+  --sheet:#fffef9;
+  --ink:#202e2a;
+  --muted:#53615a;
+  --line:#c7cec2;
+  --green:#175844;
+  --sage:#d8ead5;
+  --plum:#61374e;
+  --plum-mist:#f3e8e9;
+  --ochre:#945017;
+  --peach:#f4d3a6;
+  --blue:#294e64;
+  --blue-mist:#e4edf1;
+  --body:"DM Sans","Open Sans",Arial,sans-serif;
+  --display:"Instrument Serif",Georgia,"Times New Roman",serif;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:6rem;
+}
+
+body {
+  margin:0;
+  color:var(--ink);
+  background:var(--paper);
+  font:1rem/1.54 var(--body);
+}
+
+button,select,input,textarea {
+  font:inherit;
+  color:inherit;
+}
+
+button,select,summary,input[type=range],input[type=checkbox],input[type=radio] {
+  cursor:pointer;
+}
+
+a {
+  color:var(--green);
+  text-underline-offset:.2em;
+}
+
+:focus-visible {
+  outline:3px solid #176dcc;
+  outline-offset:4px;
+}
+
+.skip {
+  position:absolute;
+  left:.7rem;
+  top:-6rem;
+  z-index:5;
+  background:white;
+  padding:.6rem;
+}
+
+.skip:focus {
+  top:.5rem;
+}
+
+.wrap {
+  width:min(1216px,calc(100% - 7vw));
+  margin:auto;
+}
+
+header {
+  border-bottom:1px solid var(--line);
+  background:#fffdf5;
+  position:sticky;
+  top:0;
+  z-index:3;
+}
+
+.mast {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:.85rem 0;
+}
+
+.brand {
+  display:inline-flex;
+  align-items:center;
+  gap:.63rem;
+  font-family:var(--display);
+  font-size:1.68rem;
+  line-height:1.05;
+  font-weight:bold;
+  color:var(--ink);
+  text-decoration:none;
+}
+
+.brand-mark {
+  height:1.38rem;
+  width:1.58rem;
+  border:2px solid var(--green);
+  border-radius:2px 5px 2px 2px;
+  display:inline-block;
+  position:relative;
+  background:linear-gradient(90deg,var(--sage) 0 30%,var(--green) 30% 38%,transparent 38%);
+}
+
+.jump {
+  font-size:.86rem;
+  max-width:min(47vw,17rem);
+  padding:.47rem 1.3rem .47rem .7rem;
+  border:1px solid #abb7ac;
+  background:var(--sheet);
+  border-radius:.35rem;
+}
+
+.intro {
+  padding:clamp(2.5rem,5vw,4.6rem) 0 2.4rem;
+}
+
+.intro h1 {
+  font:normal clamp(2.8rem,6.3vw,5.25rem)/.98 var(--display);
+  letter-spacing:-.06em;
+  margin:0;
+}
+
+.intro h1 em {
+  font-weight:normal;
+  color:var(--green);
+}
+
+.intro p {
+  color:var(--muted);
+  max-width:65ch;
+  font-size:clamp(1rem,1.5vw,1.13rem);
+  margin:1.05rem 0 0;
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1.4rem;
+  align-items:start;
+  padding-bottom:2.5rem;
+}
+
+.case {
+  border:1px solid var(--line);
+  border-radius:.8rem;
+  background:var(--sheet);
+  padding:clamp(1.1rem,2.35vw,2.05rem);
+  min-width:0;
+  scroll-margin-top:5rem;
+}
+
+.case:target {
+  box-shadow:0 0 0 3px var(--green);
+}
+
+.label {
+  font:700 .71rem/1.25 var(--body);
+  text-transform:uppercase;
+  letter-spacing:.12em;
+  color:var(--green);
+  display:flex;
+  align-items:center;
+  gap:.55rem;
+}
+
+.label:before {
+  content:"";
+  width:1.5rem;
+  height:2px;
+  background:currentColor;
+}
+
+.makers .label {
+  color:var(--plum);
+}
+
+.decide .label {
+  color:var(--blue);
+}
+
+.case h2 {
+  font:normal clamp(1.8rem,3.05vw,2.65rem)/1.05 var(--display);
+  letter-spacing:-.04em;
+  margin:.72rem 0 .7rem;
+  text-wrap:balance;
+}
+
+.case p {
+  margin:.65rem 0;
+}
+
+.lead {
+  color:var(--muted);
+}
+
+.plate {
+  background:var(--sage);
+  border-radius:.5rem;
+  padding:clamp(.95rem,1.7vw,1.4rem);
+  margin:1.1rem 0 .3rem;
+}
+
+.ink-surface {
+  background:#e1eee0;
+}
+
+.soft-blue {
+  background:var(--blue-mist);
+}
+
+.soft-plum {
+  background:var(--plum-mist);
+}
+
+.soft-amber {
+  background:#f8ecda;
+}
+
+.micro {
+  font-size:.79rem;
+  color:var(--muted);
+}
+
+.strong {
+  font-weight:700;
+}
+
+.clock {
+  font:normal clamp(2.7rem,5vw,4.2rem)/1 var(--display);
+  letter-spacing:-.06em;
+  color:#164835;
+}
+
+.facts {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem;
+  margin:.6rem 0 1rem;
+}
+
+.fact {
+  border:1px solid #9db69e;
+  background:#ffffff65;
+  border-radius:.25rem;
+  padding:.14rem .48rem;
+  font-size:.79rem;
+  font-weight:600;
+}
+
+.question {
+  font:normal 1.25rem/1.3 var(--display);
+  margin:.65rem 0;
+}
+
+details {
+  margin-top:.8rem;
+}
+
+summary {
+  font-weight:700;
+  color:var(--green);
+  width:fit-content;
+  padding:.4rem .15rem;
+  list-style-position:inside;
+}
+
+summary:hover {
+  text-decoration:underline;
+}
+
+.answer {
+  margin-top:.4rem;
+  padding:.1rem 0 .1rem .9rem;
+  border-left:3px solid var(--green);
+}
+
+.answer p {
+  margin:.3rem 0;
+}
+
+.cite-rule {
+  margin:.8rem 0 0;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.legend {
+  display:flex;
+  gap:.9rem;
+  flex-wrap:wrap;
+  font-size:.79rem;
+  color:var(--muted);
+  align-items:center;
+}
+
+.legend span {
+  display:inline-flex;
+  align-items:center;
+  gap:.3rem;
+}
+
+.swatch {
+  width:.84rem;
+  height:.58rem;
+  display:inline-block;
+  border-radius:1px;
+}
+
+.recording {
+  background:#286653;
+}
+
+.editing {
+  background:repeating-linear-gradient(135deg,#f0bb79 0 3px,#ac652b 3px 5px);
+}
+
+.slot-key {
+  height:.85rem;
+  width:0;
+  border-left:2px dashed #7f3c38;
+}
+
+.time-control {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+
+.time-control label {
+  font-size:.89rem;
+  font-weight:700;
+}
+
+.time-control output {
+  font-weight:700;
+  font-variant-numeric:tabular-nums;
+  color:var(--blue);
+}
+
+input[type=range] {
+  accent-color:var(--blue);
+  width:100%;
+  margin:.6rem 0 .4rem;
+  min-height:1.45rem;
+}
+
+.chart {
+  position:relative;
+  margin:1rem .1rem .75rem;
+  height:4.7rem;
+}
+
+.ruler {
+  position:absolute;
+  inset:0;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  border-right:1px solid #a9bec5;
+}
+
+.ruler span {
+  border-left:1px solid #a9bec5;
+}
+
+.bar {
+  position:absolute;
+  top:1.25rem;
+  height:1.18rem;
+  z-index:1;
+}
+
+.bar.recording {
+  left:33.333333%;
+  width:27.777778%;
+  border-radius:3px 0 0 3px;
+}
+
+.bar.editing {
+  left:61.111111%;
+  width:19.444444%;
+  border-radius:0 3px 3px 0;
+}
+
+.slot {
+  position:absolute;
+  left:66.666667%;
+  top:0;
+  bottom:0;
+  border-left:2px dashed #7f3c38;
+  z-index:2;
+}
+
+.ticks {
+  display:flex;
+  justify-content:space-between;
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:-.05rem;
+  font-size:.70rem;
+  font-variant-numeric:tabular-nums;
+  background:var(--blue-mist);
+  z-index:2;
+}
+
+.result {
+  font-size:.94rem;
+  font-weight:700;
+}
+
+.timing-result {
+  border-top:1px solid #bdcad0;
+  margin-top:.9rem;
+  padding-top:.6rem;
+}
+
+.timing-result p {
+  margin:.2rem 0;
+}
+
+.nums {
+  display:flex;
+  align-items:baseline;
+  flex-wrap:wrap;
+  column-gap:.7rem;
+  row-gap:.2rem;
+  font:bold clamp(1.65rem,3vw,2.3rem)/1.2 var(--display);
+}
+
+.arrow {
+  font:normal 1.3rem var(--body);
+  color:var(--muted);
+}
+
+.slips {
+  display:flex;
+  gap:.4rem;
+  margin:.5rem 0 1rem;
+}
+
+.slips span {
+  background:var(--sheet);
+  border:1px solid #a8b8a8;
+  border-radius:3px;
+  padding:.3rem .65rem;
+}
+
+.slips small {
+  display:block;
+  color:var(--muted);
+  font-size:.68rem;
+}
+
+.slips b {
+  font-family:var(--display);
+  font-size:1.3rem;
+}
+
+fieldset {
+  padding:0;
+  margin:.8rem 0;
+  border:0;
+  min-width:0;
+}
+
+legend {
+  font-weight:700;
+  font-size:.91rem;
+  padding:0 0 .25rem;
+}
+
+.choices {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.45rem;
+}
+
+.choices label {
+  padding:.32rem .52rem;
+  border:1px solid #a8aaa0;
+  border-radius:.25rem;
+  background:var(--sheet);
+  font-size:.84rem;
+  display:inline-flex;
+  gap:.34rem;
+  align-items:center;
+}
+
+.choices label:has(:checked) {
+  background:#e4ede0;
+  border-color:var(--green);
+}
+
+input[type=radio],input[type=checkbox] {
+  accent-color:var(--green);
+}
+
+.message {
+  resize:vertical;
+  width:100%;
+  min-height:6rem;
+  line-height:1.5;
+  font-size:.98rem;
+  padding:.8rem;
+  border:1px solid #baaeb2;
+  border-radius:.35rem;
+  background:var(--sheet);
+}
+
+.plain-button {
+  border:1px solid #a7aca4;
+  border-radius:.3rem;
+  background:var(--sheet);
+  padding:.35rem .7rem;
+  font-weight:700;
+  font-size:.85rem;
+}
+
+.copy-status {
+  font-size:.79rem;
+  margin-left:.5rem;
+}
+
+.check {
+  display:flex;
+  align-items:start;
+  gap:.5rem;
+  font-size:.92rem;
+  margin:.5rem 0;
+}
+
+.check input {
+  margin-top:.34rem;
+}
+
+.decision {
+  border-left:3px solid var(--plum);
+  padding:.3rem 0 .3rem 1rem;
+  margin:1.1rem 0 .2rem;
+}
+
+.decision blockquote {
+  font:normal 1.35rem/1.35 var(--display);
+  margin:0;
+}
+
+.pairs {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.75rem;
+}
+
+.pairs>div {
+  padding:.65rem .75rem;
+  background:var(--sheet);
+  border:1px solid #bcc9bf;
+  border-radius:.25rem;
+}
+
+.pairs small,.receipt small {
+  display:block;
+  color:var(--muted);
+}
+
+.receipt {
+  padding:1rem 0 .3rem;
+  border-top:1px dashed #aeb5a9;
+  border-bottom:1px dashed #aeb5a9;
+  margin:.9rem 0;
+}
+
+.receipt p {
+  margin:0 0 .65rem;
+}
+
+.receipt strong {
+  color:var(--green);
+}
+
+.share {
+  margin:.7rem 0 1rem;
+}
+
+.share-title {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:1rem;
+}
+
+.share strong {
+  font:normal 1.6rem var(--display);
+}
+
+.people {
+  display:flex;
+  gap:3px;
+  margin:.3rem 0;
+  flex-wrap:wrap;
+}
+
+.person {
+  width:1rem;
+  height:1.05rem;
+  border:1px solid #8e9a91;
+  border-radius:.45rem .45rem .14rem .14rem;
+  background:var(--sheet);
+}
+
+.person.in {
+  background:var(--green);
+  border-color:var(--green);
+}
+
+.caveat {
+  border-left:3px solid var(--ochre);
+  padding-left:.75rem;
+}
+
+.output-panel {
+  border-top:1px solid #abb9ab;
+  margin-top:.75rem;
+  padding-top:.6rem;
+}
+
+.case-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.35rem 1.25rem;
+  margin-top:1.05rem;
+  padding-top:.55rem;
+  border-top:1px solid var(--line);
+}
+
+.case-links a {
+  display:inline-flex;
+  align-items:center;
+  min-height:2rem;
+  font-size:.85rem;
+  font-weight:650;
+}
+
+footer {
+  border-top:1px solid var(--line);
+  padding:1.1rem 0 2rem;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.foot {
+  display:flex;
+  justify-content:space-between;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+
+@media(max-width:790px) {
+  .gallery {
+    grid-template-columns:1fr;
+  }
+  .case {
+    padding:1.35rem;
+  }
+  .intro {
+    padding:2.35rem 0 1.6rem;
+  }
+  .wrap {
+    width:min(620px,calc(100% - 2rem));
+  }
+}
+
+@media(max-width:390px) {
+  .mast {
+    gap:.45rem;
+  }
+  .brand {
+    font-size:1.3rem;
+    gap:.35rem;
+  }
+  .mast .jump {
+    max-width:46%;
+    min-width:0;
+    font-size:.77rem;
+  }
+  .case {
+    padding:1rem;
+  }
+  .people {
+    gap:2px;
+  }
+  .person {
+    width:.9rem;
+  }
+  .pairs {
+    gap:.35rem;
+  }
+  .pairs>div {
+    padding:.45rem;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior:auto;
+  }
+}
+
+@media print {
+  body {
+    background:white;
+    font-size:10pt;
+  }
+  .wrap {
+    width:100%;
+  }
+  header {
+    position:static;
+  }
+  .jump,.skip,.plain-button,.copy-status,.top,.control-only {
+    display:none!important;
+  }
+  .intro {
+    padding:1rem 0;
+  }
+  .intro h1 {
+    font-size:32pt;
+  }
+  .gallery {
+    display:block;
+  }
+  .case {
+    break-inside:avoid;
+    margin-bottom:.9rem;
+    padding:1rem;
+  }
+  .case h2 {
+    font-size:20pt;
+  }
+  .case:target {
+    box-shadow:none;
+  }
+  details>*,details::details-content {
+    display:block!important;
+    content-visibility:visible!important;
+  }
+  details summary {
+    list-style:none;
+  }
+  * {
+    print-color-adjust:exact;
+    -webkit-print-color-adjust:exact;
+  }
+  .chart,.plate {
+    break-inside:avoid;
+  }
+}
+</style>
+</head>
+<body id="top"><a class="skip" href="#examples">Skip to examples</a>
+<header><div class="wrap mast"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Fieldbook</a>
+<select class="jump" aria-label="Jump to an example" id="jump"><option value="">Jump to an example…</option>
+<optgroup label="Learn and practise"><option value="read-for-use">Use a watering rule</option><option value="choose-a-method">Count people or handovers</option><option value="repair-a-mistake">Fix a discount calculation</option></optgroup>
+<optgroup label="Make work easier"><option value="start-an-avoided-task">Send the lunch reply</option><option value="redesign-draining-work">Try an easier caption order</option><option value="reconsider-a-goal">End a posting streak</option></optgroup>
+<optgroup label="Decide and plan"><option value="find-decision-evidence">Compare two seed batches</option><option value="forecast-from-experience">Check the handoff time</option></optgroup>
+<optgroup label="Follow through and improve"><option value="review-follow-through">Record the invitations</option><option value="improve-the-next-attempt">Compare demo participation</option></optgroup>
+</select></div></header>
+<main class="wrap"><div class="intro"><h1>The skills <em>in practice.</em></h1><p>Try ten illustrated examples. Check a watering rule, move a recording session earlier, or change one detail in a lunch invitation. Each example links to a skill you can use in your own chat.</p></div>
+<div id="examples" class="gallery" tabindex="-1">
+<article class="case" id="read-for-use" aria-labelledby="read-for-use-title" data-slug="read-for-use" tabindex="-1">
+<span class="label">Read for use</span><h2 id="read-for-use-title">Can I turn on the tap?</h2><p class="lead">The allotment uses collected rainwater. The notice permits tap water before 08:00 when the tank is empty. During a frost warning the tap closes.</p>
+<div class="plate ink-surface"><div class="clock">07:30</div><div class="facts"><span class="fact">Empty tank</span><span class="fact">Frost warning</span></div><div class="question">Which condition decides whether you can use the tap?</div>
+<details id="watering-answer"><summary>Reveal the watering rule</summary><div class="answer"><p><strong>The tap is closed.</strong> Frost overrides the early-morning exception.</p><p>Use collected rainwater first. Use the tap only when the tank is empty, it is before 08:00, and there is no frost warning.</p></div></details></div><div class="case-links"><a aria-label="Try the read for use trial" href="../docs/trials/read-for-use.md">Try the trial</a><a aria-label="Open the read for use chat edition" href="../downloads/read-for-use.md">Open chat edition</a></div></article>
+<article class="case decide" id="forecast-from-experience" aria-labelledby="forecast-from-experience-title" data-slug="forecast-from-experience" tabindex="-1">
+<span class="label">Forecast from experience</span><h2 id="forecast-from-experience-title">Will the cut be ready?</h2><p class="lead">Your first estimate was two hours. The last audio guide took 50 minutes to record and 35 to edit. Its finished cut waited overnight for review. This time the narrator can listen Tuesday at 14:00.</p>
+<div class="plate soft-blue"><div class="time-control"><label for="start-time">Tuesday start time</label><output id="start-label" for="start-time">13:00</output></div><input type="range" id="start-time" min="720" max="810" value="780" step="5" aria-valuetext="13:00">
+<div class="chart" role="img" aria-label="Recording from 13:00 to 13:50, editing until 14:25. Handoff at 14:00." id="time-chart"><div class="ruler" aria-hidden="true"><span></span><span></span><span></span></div><div class="bar recording" id="rec"></div><div class="bar editing" id="edit"></div><div class="slot"></div><div class="ticks"><span>12:00</span><span>13:00</span><span>14:00</span><span>15:00</span></div></div>
+<div class="legend"><span><i class="swatch recording"></i>Record · 50 min</span><span><i class="swatch editing"></i>Edit · 35 min</span><span><i class="slot-key"></i>Handoff</span></div>
+<div class="timing-result" aria-live="polite"><p class="result" id="cut-ready">Cut ready at 14:25 · 25 minutes late.</p><p class="micro" id="cut-note">The 14:00 slot is missed. A new listening time needs confirmation.</p></div></div>
+<div class="case-links"><a aria-label="Try the forecast from experience trial" href="../docs/trials/forecast-from-experience.md">Try the trial</a><a aria-label="Open the forecast from experience chat edition" href="../downloads/forecast-from-experience.md">Open chat edition</a></div></article>
+<article class="case" id="choose-a-method" aria-labelledby="choose-a-method-title" data-slug="choose-a-method" tabindex="-1"><span class="label">Choose a method</span><h2 id="choose-a-method-title">People or handovers?</h2><p class="lead">Imagine a neighborhood tool swap logged three loans yesterday. Each slip below belongs to one handover.</p><div class="plate"><div class="slips" aria-label="Three loans, by J, J and M"><span><small>Borrower</small><b>J</b></span><span><small>Borrower</small><b>J</b></span><span><small>Borrower</small><b>M</b></span></div><div class="question">How many neighbors did we reach? How many handovers did volunteers handle?</div><details><summary>Reveal the deciding cue</summary><div class="answer"><p><strong>Reach = 2 people.</strong> J and M each count once. <strong>Work handled = 3 events.</strong> Both of J's handovers required work.</p><p>Ask which thing should count once.</p></div></details></div><div class="case-links"><a aria-label="Try the choose a method trial" href="../docs/trials/choose-a-method.md">Try the trial</a><a aria-label="Open the choose a method chat edition" href="../downloads/choose-a-method.md">Open chat edition</a></div></article>
+<article class="case" id="repair-a-mistake" aria-labelledby="repair-a-mistake-title" data-slug="repair-a-mistake" tabindex="-1"><span class="label">Repair a mistake</span><h2 id="repair-a-mistake-title">Discount the new price.</h2><p class="lead">Adding 25% and 20% made a £40 desk look like £22. The second discount applies to the reduced price.</p><div class="plate soft-amber"><div class="nums"><span>£40</span><span class="arrow">→</span><span>£30</span><span class="arrow">→</span><span>£24</span></div><p>Take 25% off £40, then 20% off £30. That second saving is £6.</p><div class="question">Try again with a £60 desk. Is £36 right?</div><details><summary>Check the new case</summary><div class="answer"><p><strong>Yes.</strong> £60 × 0.75 = £45. Then £45 × 0.80 = £36. Keep the intermediate price visible to catch a wrong discount base.</p></div></details></div><div class="case-links"><a aria-label="Try the repair a mistake trial" href="../docs/trials/repair-a-mistake.md">Try the trial</a><a aria-label="Open the repair a mistake chat edition" href="../downloads/repair-a-mistake.md">Open chat edition</a></div></article>
+<article class="case makers" id="start-an-avoided-task" aria-labelledby="start-an-avoided-task-title" data-slug="start-an-avoided-task" tabindex="-1"><span class="label">Start a task you keep putting off</span><h2 id="start-an-avoided-task-title">Send the lunch reply.</h2><p class="lead">You can arrive after 1 on Sunday. Your sister needs an answer.</p><div class="plate soft-plum"><fieldset class="control-only"><legend>What do you know about lunch?</legend><div class="choices"><label><input type="radio" name="lunch" value="unknown" checked>Time unconfirmed</label><label><input type="radio" name="lunch" value="noon">Lunch is at noon</label></div></fieldset><textarea class="message" aria-label="Reply to your sister" id="lunch-message" readonly>I can come after 1 on Sunday. What time are you planning to eat?</textarea><button type="button" id="copy" class="plain-button">Copy reply</button><span class="copy-status" role="status" id="copy-status"></span></div><div class="case-links"><a aria-label="Try the start a task you keep putting off trial" href="../docs/trials/start-an-avoided-task.md">Try the trial</a><a aria-label="Open the start a task you keep putting off chat edition" href="../downloads/start-an-avoided-task.md">Open chat edition</a></div></article>
+<article class="case makers" id="redesign-draining-work" aria-labelledby="redesign-draining-work-title" data-slug="redesign-draining-work" tabindex="-1"><span class="label">Redesign draining work</span><h2 id="redesign-draining-work-title">Batch the captions.</h2><p class="lead">The test batch felt easier, but one name was wrong. Try the new order again tomorrow with a check for each name and event.</p><div class="plate soft-plum"><p>Group photos by event. Draft one group at a time, then match <strong>each photo</strong> to the checked contact sheet before releasing its caption.</p><fieldset><legend>Sign off the next batch</legend><label class="check"><input type="checkbox" id="names"> Every name matches the checked sheet.</label><label class="check"><input type="checkbox" id="events"> Every event matches the checked sheet.</label></fieldset><p class="output-panel result" id="caption-verdict" aria-live="polite">Hold the batch. Names and events both need checking.</p></div><div class="case-links"><a aria-label="Try the redesign draining work trial" href="../docs/trials/redesign-draining-work.md">Try the trial</a><a aria-label="Open the redesign draining work chat edition" href="../downloads/redesign-draining-work.md">Open chat edition</a></div></article>
+<article class="case makers" id="reconsider-a-goal" aria-labelledby="reconsider-a-goal-title" data-slug="reconsider-a-goal" tabindex="-1"><span class="label">Reconsider a goal</span><h2 id="reconsider-a-goal-title">Close the posting streak.</h2><p class="lead">Daily sketches began as a way to stay close to a cousin. Saturday drawing now serves that purpose. No public posts are owed.</p><div class="decision"><blockquote>“I'm ending the daily posts. Drawing with my cousin on Saturdays is the part I want to keep.”</blockquote></div><div class="case-links"><a aria-label="Try the reconsider a goal trial" href="../docs/trials/reconsider-a-goal.md">Try the trial</a><a aria-label="Open the reconsider a goal chat edition" href="../downloads/reconsider-a-goal.md">Open chat edition</a></div></article>
+<article class="case decide" id="find-decision-evidence" aria-labelledby="find-decision-evidence-title" data-slug="find-decision-evidence" tabindex="-1"><span class="label">Find decision evidence</span><h2 id="find-decision-evidence-title">What can one shelf tell us?</h2><p class="lead">Two friends reported poor sprouting. Compare the mailed batch and a previously reliable batch side by side on the warm shelf.</p><div class="plate soft-blue"><p>Use equal numbers and the same water, medium and observation period. Label each batch and count how many sprout.</p><label for="seed-results" class="strong">Suppose you observe…</label><br><select id="seed-results" class="jump" style="max-width:100%;margin:.35rem 0"><option value="lower">Mailed batch sprouts less</option><option value="both-well">Both batches sprout well</option><option value="both-poor">Both batches sprout poorly</option><option value="higher">Mailed batch sprouts more</option></select>
+<div class="output-panel" aria-live="polite"><strong id="seed-conclusion">A batch difference is plausible.</strong><p id="seed-why">The mailed batch did worse under the same warm conditions. The result favors investigating that batch.</p></div><p class="caveat">Every seed in this comparison was on the warm shelf. This comparison cannot establish what happened on the cold windowsill.</p></div><div class="case-links"><a aria-label="Try the find decision evidence trial" href="../docs/trials/find-decision-evidence.md">Try the trial</a><a aria-label="Open the find decision evidence chat edition" href="../downloads/find-decision-evidence.md">Open chat edition</a></div></article>
+<article class="case" id="review-follow-through" aria-labelledby="review-follow-through-title" data-slug="review-follow-through" tabindex="-1"><span class="label">Review follow-through</span><h2 id="review-follow-through-title">Keep a factual check-in.</h2><p class="lead">The commitment was to send two volunteer invitations by Wednesday. Both went out Tuesday.</p><div class="receipt"><p><small>Your action</small><strong>2 of 2 invitations sent · Tuesday</strong></p><p><small>First check-in</small>No replies received.</p><p><small>Latest update</small>One person declined. The other invitation is unanswered.</p></div><div class="case-links"><a aria-label="Try the review follow-through trial" href="../docs/trials/review-follow-through.md">Try the trial</a><a aria-label="Open the review follow-through chat edition" href="../downloads/review-follow-through.md">Open chat edition</a></div></article>
+<article class="case" id="improve-the-next-attempt" aria-labelledby="improve-the-next-attempt-title" data-slug="improve-the-next-attempt" tabindex="-1"><span class="label">Improve the next attempt</span><h2 id="improve-the-next-attempt-title">Did the marked spot help?</h2><p class="lead">At the first repair demo, three visitors said they couldn't see where to stand. You marked a spot at the next demo and counted again.</p><div class="plate"><div class="share"><div class="share-title"><span>First demo</span><strong>2 / 12</strong></div><div class="people" aria-hidden="true"><i class="person in"></i><i class="person in"></i><i class="person"></i><i class="person"></i><i class="person"></i><i class="person"></i><i class="person"></i><i class="person"></i><i class="person"></i><i class="person"></i><i class="person"></i><i class="person"></i></div><span class="micro">16.7% tried the tool</span></div><div class="share"><div class="share-title"><span>With a marked spot</span><strong>6 / 8</strong></div><div class="people" aria-hidden="true"><i class="person in"></i><i class="person in"></i><i class="person in"></i><i class="person in"></i><i class="person in"></i><i class="person in"></i><i class="person"></i><i class="person"></i></div><span class="micro">75% tried the tool</span></div><p class="caveat">Participation rose. The second group was mostly experienced volunteers. The change in group composition leaves the mark's contribution uncertain.</p></div><div class="case-links"><a aria-label="Try the improve the next attempt trial" href="../docs/trials/improve-the-next-attempt.md">Try the trial</a><a aria-label="Open the improve the next attempt chat edition" href="../downloads/improve-the-next-attempt.md">Open chat edition</a></div></article>
+</div></main><footer><div class="wrap foot"><span>These are illustrative scenarios. For a fresh case, <a href="../docs/trials/README.md">choose a hands-on trial</a>.</span><a class="top" href="#top">Back to top ↑</a></div></footer>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+byId('jump').addEventListener('change', event => {
+  const target = byId(event.target.value);
+  if (!target) return;
+  location.hash = target.id;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'start'});
+  event.target.selectedIndex = 0;
+});
+function time(minutes) {
+  return String(Math.floor(minutes / 60)).padStart(2,'0') + ':' + String(minutes % 60).padStart(2,'0');
+}
+function drawTime() {
+  const start = Number(byId('start-time').value);
+  const endRecord = start + 50;
+  const ready = endRecord + 35;
+  const gap = 840 - ready;
+  const clockPercent = minute => (minute - 720) / 180 * 100 + '%';
+  byId('start-label').textContent = time(start);
+  byId('start-time').setAttribute('aria-valuetext',time(start));
+  byId('rec').style.left = clockPercent(start);
+  byId('edit').style.left = clockPercent(endRecord);
+  byId('time-chart').setAttribute('aria-label','Recording from '+time(start)+' to '+time(endRecord)+', editing until '+time(ready)+'. Handoff at 14:00.');
+  const timing = gap < 0 ? -gap+' minutes late.' : gap === 0 ? 'no handoff margin.' : gap+' minutes early.';
+  byId('cut-ready').textContent = 'Cut ready at '+time(ready)+' · '+timing;
+  byId('cut-note').textContent = gap < 0 ? 'The 14:00 slot is missed. A new listening time needs confirmation.' : gap === 0 ? 'The cut is ready exactly at 14:00. Confirm the narrator can receive it then.' : 'At the comparable pace, the cut can be handed over before the 14:00 slot.';
+}
+byId('start-time').addEventListener('input',drawTime);
+drawTime();
+const lunchReplies = {
+  unknown:'I can come after 1 on Sunday. What time are you planning to eat?',
+  noon:"I can’t make noon, but I’d love to come for tea after 1. Would that work?"
+};
+document.querySelectorAll('[name=lunch]').forEach(radio => radio.addEventListener('change',() => {
+  byId('lunch-message').value=lunchReplies[radio.value];
+  byId('copy-status').textContent='';
+}));
+byId('copy').addEventListener('click',async () => {
+  const field = byId('lunch-message');
+  try {
+    if (!navigator.clipboard) throw new Error('Use text selection');
+    await navigator.clipboard.writeText(field.value);
+    byId('copy-status').textContent='Copied.';
+  } catch {
+    field.focus();
+    field.select();
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch { /* Keep the reply selected for manual copying. */ }
+    byId('copy-status').textContent = copied ? 'Copied.' : 'Reply selected. Use your copy command.';
+  }
+});
+function checkBatch() {
+  const names = byId('names').checked;
+  const events = byId('events').checked;
+  byId('caption-verdict').textContent = names && events ? 'Both accuracy checks reported complete. Keep the order if switching felt easier.' : names ? 'Hold the batch. Check each event.' : events ? 'Hold the batch. Check each name.' : 'Hold the batch. Names and events both need checking.';
+}
+byId('names').addEventListener('change',checkBatch);
+byId('events').addEventListener('change',checkBatch);
+const seedOutcomes = {
+  lower:['A batch difference is plausible.','The mailed batch did worse under the same warm conditions. The result favors investigating that batch.'],
+  'both-well':['Both can sprout in warmth.','The comparison gives little support to a large batch deficit here. A difference between the homes and shelf remains possible.'],
+  'both-poor':['The comparison is inconclusive.','The previously reliable batch also did poorly. Check the shared setup or the condition of both batches before blaming either one.'],
+  higher:['The mailed batch did better here.','This result weighs against a general weakness in the mailed batch under these conditions. It does not explain the two home results.']
+};
+byId('seed-results').addEventListener('change',event => {
+  const [conclusion,why]=seedOutcomes[event.target.value];
+  byId('seed-conclusion').textContent=conclusion;
+  byId('seed-why').textContent=why;
+});
+</script>
+</body></html>

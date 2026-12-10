@@ -1,0 +1,5 @@
+# Evidence and limits
+
+- **Research.** A synthesis of 75 studies found associations among self-concordant goal motives, effort and attainment, psychological need satisfaction, and well-being. Reasons can be mixed. These associations do not tell an assistant which goal a particular person should prefer. [Sezer and colleagues, 2025](https://doi.org/10.1037/mot0000366)
+- **Research.** A review of goal adjustment distinguished disengaging from a goal, engaging with another, and flexibility in how one pursues a goal. The authors rated the accumulated evidence low to moderate because of heterogeneity, possible publication bias, and reliance on cross-sectional data. This supports caution about predicting what stopping or persisting will do for one person. [Riddell and colleagues, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12932095/)
+- **This implementation.** The aim-and-means distinction, a short comparison of live choices, and a trial with a cost cap and informative observation are our synthesis for use in conversation. The examples are authored illustrations. The skill has no measured human effectiveness results.
