@@ -8,7 +8,12 @@
       "instructions": "skills/choose-a-method/SKILL.md",
       "trial": "docs/trials/choose-a-method.md",
       "chat": "downloads/choose-a-method.md",
-      "zip": "downloads/choose-a-method.zip"
+      "zip": "downloads/choose-a-method.zip",
+      "visual": {
+        "image": "docs/images/skills/choose-a-method.png",
+        "alt": "Three loan slips labelled J, J and M.",
+        "text": "Three loan slips record J, J and M. Count distinct borrowers to measure reach (2 people). Count every handover to measure volunteer work (3 events)."
+      }
     },
     {
       "name": "find-decision-evidence",
@@ -18,7 +23,12 @@
       "instructions": "skills/find-decision-evidence/SKILL.md",
       "trial": "docs/trials/find-decision-evidence.md",
       "chat": "downloads/find-decision-evidence.md",
-      "zip": "downloads/find-decision-evidence.zip"
+      "zip": "downloads/find-decision-evidence.zip",
+      "visual": {
+        "image": "docs/images/skills/find-decision-evidence.png",
+        "alt": "Two seed batches compared on the same warm shelf.",
+        "text": "With equal numbers of seeds and the same water, medium and observation period, the mailed batch sprouts less than the previously reliable batch. Investigate a possible batch difference. A warm-shelf comparison cannot tell you what happened on a cold windowsill."
+      }
     },
     {
       "name": "forecast-from-experience",
@@ -28,7 +38,12 @@
       "instructions": "skills/forecast-from-experience/SKILL.md",
       "trial": "docs/trials/forecast-from-experience.md",
       "chat": "downloads/forecast-from-experience.md",
-      "zip": "downloads/forecast-from-experience.zip"
+      "zip": "downloads/forecast-from-experience.zip",
+      "visual": {
+        "image": "docs/images/skills/forecast-from-experience.png",
+        "alt": "Recording and editing timeline crossing a 14:00 handoff.",
+        "text": "A 13:00 start plus 50 minutes of recording and 35 minutes of editing gives a 14:25 finish. The cut misses the 14:00 handoff by 25 minutes. A 12:35 start would leave zero margin."
+      }
     },
     {
       "name": "improve-the-next-attempt",
@@ -38,7 +53,12 @@
       "instructions": "skills/improve-the-next-attempt/SKILL.md",
       "trial": "docs/trials/improve-the-next-attempt.md",
       "chat": "downloads/improve-the-next-attempt.md",
-      "zip": "downloads/improve-the-next-attempt.zip"
+      "zip": "downloads/improve-the-next-attempt.zip",
+      "visual": {
+        "image": "docs/images/skills/improve-the-next-attempt.png",
+        "alt": "Two repair-demo groups with 2 of 12 and 6 of 8 people trying the tool.",
+        "text": "Before a standing spot was marked, 2 of 12 participants tried the tool. At the next demo 6 of 8 tried it. The second group had more experienced volunteers, so the higher share alone cannot establish that the mark caused the change."
+      }
     },
     {
       "name": "read-for-use",
@@ -48,7 +68,12 @@
       "instructions": "skills/read-for-use/SKILL.md",
       "trial": "docs/trials/read-for-use.md",
       "chat": "downloads/read-for-use.md",
-      "zip": "downloads/read-for-use.zip"
+      "zip": "downloads/read-for-use.zip",
+      "visual": {
+        "image": "docs/images/skills/read-for-use.png",
+        "alt": "Watering notice at 07:30 with an empty tank and a frost warning.",
+        "text": "An empty tank normally permits tap water before 08:00. At 07:30 a frost warning closes the tap. Check the exception before applying the time rule."
+      }
     },
     {
       "name": "reconsider-a-goal",
@@ -58,7 +83,12 @@
       "instructions": "skills/reconsider-a-goal/SKILL.md",
       "trial": "docs/trials/reconsider-a-goal.md",
       "chat": "downloads/reconsider-a-goal.md",
-      "zip": "downloads/reconsider-a-goal.zip"
+      "zip": "downloads/reconsider-a-goal.zip",
+      "visual": {
+        "image": "docs/images/skills/reconsider-a-goal.png",
+        "alt": "A closing note for a daily sketch-posting streak.",
+        "text": "Daily sketch posts began as a way to stay close to a cousin. Saturday drawing now serves that purpose, and no public posts are owed. The person chooses to end daily posting and keep drawing together."
+      }
     },
     {
       "name": "redesign-draining-work",
@@ -68,7 +98,12 @@
       "instructions": "skills/redesign-draining-work/SKILL.md",
       "trial": "docs/trials/redesign-draining-work.md",
       "chat": "downloads/redesign-draining-work.md",
-      "zip": "downloads/redesign-draining-work.zip"
+      "zip": "downloads/redesign-draining-work.zip",
+      "visual": {
+        "image": "docs/images/skills/redesign-draining-work.png",
+        "alt": "Caption batch held until names and events are checked.",
+        "text": "Grouping photos by event made captioning feel easier, but one name was wrong. On the next batch, compare each photo with the checked contact sheet. Release captions only after both names and events match."
+      }
     },
     {
       "name": "repair-a-mistake",
@@ -78,7 +113,12 @@
       "instructions": "skills/repair-a-mistake/SKILL.md",
       "trial": "docs/trials/repair-a-mistake.md",
       "chat": "downloads/repair-a-mistake.md",
-      "zip": "downloads/repair-a-mistake.zip"
+      "zip": "downloads/repair-a-mistake.zip",
+      "visual": {
+        "image": "docs/images/skills/repair-a-mistake.png",
+        "alt": "Two successive discounts take a desk from £40 to £30 to £24.",
+        "text": "Take 25% off £40 to get £30, then 20% off £30 to get £24. Keeping the intermediate price visible shows which amount the second discount applies to. On a £60 desk the same discounts give £36."
+      }
     },
     {
       "name": "review-follow-through",
@@ -88,7 +128,12 @@
       "instructions": "skills/review-follow-through/SKILL.md",
       "trial": "docs/trials/review-follow-through.md",
       "chat": "downloads/review-follow-through.md",
-      "zip": "downloads/review-follow-through.zip"
+      "zip": "downloads/review-follow-through.zip",
+      "visual": {
+        "image": "docs/images/skills/review-follow-through.png",
+        "alt": "A check-in showing two invitations sent, one decline and one pending reply.",
+        "text": "The commitment was to send two invitations by Wednesday. Both went out Tuesday. One person later declined and the other has not answered. The sending commitment is complete; participation is still uncertain."
+      }
     },
     {
       "name": "start-an-avoided-task",
@@ -98,7 +143,12 @@
       "instructions": "skills/start-an-avoided-task/SKILL.md",
       "trial": "docs/trials/start-an-avoided-task.md",
       "chat": "downloads/start-an-avoided-task.md",
-      "zip": "downloads/start-an-avoided-task.zip"
+      "zip": "downloads/start-an-avoided-task.zip",
+      "visual": {
+        "image": "docs/images/skills/start-an-avoided-task.png",
+        "alt": "A draft reply to a lunch invitation with the meal time still unknown.",
+        "text": "You can arrive after 1 on Sunday. With lunch time unconfirmed, the usable first step is a reply: “I can come after 1 on Sunday. What time are you planning to eat?”"
+      }
     }
   ]
 }

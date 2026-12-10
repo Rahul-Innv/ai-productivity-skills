@@ -10,7 +10,7 @@ from pathlib import Path, PurePosixPath
 import posixpath
 import re
 import tempfile
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urlencode, urlsplit
 import zipfile
 
 
@@ -167,6 +167,9 @@ def verify(directory, sources):
 
 
 def catalog_entries(sources):
+    examples = json.loads((ROOT / "gallery/examples.json").read_text(encoding="utf-8"))
+    require(not (examples.keys() - sources.keys()), "Visual example has no matching public skill")
+    gallery = (ROOT / "gallery/index.html").read_text(encoding="utf-8")
     skills = []
     for slug, files in sources.items():
         metadata, body = parse_entry(slug, files["SKILL.md"].decode("utf-8"))
@@ -181,6 +184,15 @@ def catalog_entries(sources):
             "chat": f"downloads/{slug}.md",
             "zip": f"downloads/{slug}.zip",
         })
+        if slug in examples:
+            example = examples[slug]
+            require(all(isinstance(example.get(k), str) and example[k].strip() for k in ("alt", "text")),
+                    f"{slug}: visual needs alt text and a standalone explanation")
+            image = f"docs/images/skills/{slug}.png"
+            require((ROOT / image).is_file() and (ROOT / image).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
+                    f"{slug}: missing or invalid PNG")
+            require(f'data-slug="{slug}"' in gallery, f"{slug}: gallery case missing")
+            skills[-1]["visual"] = {"image": image, **example}
     return skills
 
 
@@ -207,12 +219,26 @@ def reader_pages(skills):
         example = heading.group(1).strip()
         index.append(f"| [{title.replace('|', '&#124;')}]({filename}) | {example.replace('|', '&#124;')} |")
         source = f"../../skills/{slug}"
+        visual = skill.get("visual")
+        preview = []
+        if visual:
+            preview = [
+                f"![{visual['alt']}](../../{visual['image']})", visual["text"],
+                f"[Download the example image](../../{visual['image']}?raw=true) · "
+                "[Download the interactive gallery](../../gallery/index.html?raw=true). "
+                f"Open the HTML file and select **{title}**.",
+            ]
+        feedback = "https://github.com/Rahul-Innv/ai-productivity-skills/issues/new?" + urlencode({
+            "title": f"Reader trial: {title}",
+            "body": "Edition and assistant used: \nVerdict (Ready / Revise / Hold): \n"
+                    "What I tried and what I could use or needed to correct: ",
+        })
         page = [
             f"# {title}", skill["description"],
             f"Copy the [chat edition](../../{skill['chat']}) into a fresh conversation, "
             f"or [download the skill ZIP](../../{skill['zip']}?raw=true) and "
             "[install it in your assistant](../usage.md).",
-            "## How it works", method.group(1).strip(),
+            "## How it works", method.group(1).strip(), *preview,
             f"## Try it · {example}",
             "Send this prompt with the skill loaded, or describe your own situation.",
             prompt.group(),
@@ -221,6 +247,10 @@ def reader_pages(skills):
             f"- [Skill instructions](../../{skill['instructions']})\n"
             f"- [Worked examples and practice cases]({source}/references/practice.md)\n"
             f"- [Sources and limits]({source}/references/evidence.md)",
+            "## After you try it",
+            "Would you use the result as it stands (**Ready**), use it after a correction (**Revise**), "
+            "or set it aside (**Hold**)? Note which assistant you used and what led to your verdict. "
+            f"You can keep it private or [share a redacted trial on GitHub]({feedback}).",
             "[Browse all Fieldbook skills](README.md)",
         ]
         pages[filename] = ("\n\n".join(page) + "\n").encode("utf-8")

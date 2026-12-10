@@ -1,0 +1,42 @@
+{
+  "read-for-use": {
+    "alt": "Watering notice at 07:30 with an empty tank and a frost warning.",
+    "text": "An empty tank normally permits tap water before 08:00. At 07:30 a frost warning closes the tap. Check the exception before applying the time rule."
+  },
+  "choose-a-method": {
+    "alt": "Three loan slips labelled J, J and M.",
+    "text": "Three loan slips record J, J and M. Count distinct borrowers to measure reach (2 people). Count every handover to measure volunteer work (3 events)."
+  },
+  "repair-a-mistake": {
+    "alt": "Two successive discounts take a desk from £40 to £30 to £24.",
+    "text": "Take 25% off £40 to get £30, then 20% off £30 to get £24. Keeping the intermediate price visible shows which amount the second discount applies to. On a £60 desk the same discounts give £36."
+  },
+  "forecast-from-experience": {
+    "alt": "Recording and editing timeline crossing a 14:00 handoff.",
+    "text": "A 13:00 start plus 50 minutes of recording and 35 minutes of editing gives a 14:25 finish. The cut misses the 14:00 handoff by 25 minutes. A 12:35 start would leave zero margin."
+  },
+  "start-an-avoided-task": {
+    "alt": "A draft reply to a lunch invitation with the meal time still unknown.",
+    "text": "You can arrive after 1 on Sunday. With lunch time unconfirmed, the usable first step is a reply: “I can come after 1 on Sunday. What time are you planning to eat?”"
+  },
+  "redesign-draining-work": {
+    "alt": "Caption batch held until names and events are checked.",
+    "text": "Grouping photos by event made captioning feel easier, but one name was wrong. On the next batch, compare each photo with the checked contact sheet. Release captions only after both names and events match."
+  },
+  "reconsider-a-goal": {
+    "alt": "A closing note for a daily sketch-posting streak.",
+    "text": "Daily sketch posts began as a way to stay close to a cousin. Saturday drawing now serves that purpose, and no public posts are owed. The person chooses to end daily posting and keep drawing together."
+  },
+  "find-decision-evidence": {
+    "alt": "Two seed batches compared on the same warm shelf.",
+    "text": "With equal numbers of seeds and the same water, medium and observation period, the mailed batch sprouts less than the previously reliable batch. Investigate a possible batch difference. A warm-shelf comparison cannot tell you what happened on a cold windowsill."
+  },
+  "review-follow-through": {
+    "alt": "A check-in showing two invitations sent, one decline and one pending reply.",
+    "text": "The commitment was to send two invitations by Wednesday. Both went out Tuesday. One person later declined and the other has not answered. The sending commitment is complete; participation is still uncertain."
+  },
+  "improve-the-next-attempt": {
+    "alt": "Two repair-demo groups with 2 of 12 and 6 of 8 people trying the tool.",
+    "text": "Before a standing spot was marked, 2 of 12 participants tried the tool. At the next demo 6 of 8 tried it. The second group had more experienced volunteers, so the higher share alone cannot establish that the mark caused the change."
+  }
+}

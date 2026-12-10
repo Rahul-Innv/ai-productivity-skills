@@ -30,4 +30,4 @@ Revise the draft once using the reply. Check whether it gets you closer to a han
 
 If you share feedback, name the skill and assistant you used. Describe what you tried and what you could do afterward. Use a redacted example suitable for a public issue.
 
-[Share feedback on GitHub](https://github.com/Rahul-Innv/ai-productivity-skills/issues/new) · [Find another trial](README.md)
+[Record your verdict](../skills/start-an-avoided-task.md#after-you-try-it) · [Find another trial](README.md)

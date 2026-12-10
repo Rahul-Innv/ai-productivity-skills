@@ -26,4 +26,4 @@ As a workplace variation, two independent print jobs take 8 and 12 minutes from 
 
 If you share feedback, name the skill and assistant you used. Describe what you tried and what you could do afterward. Use a redacted example suitable for a public issue.
 
-[Share feedback on GitHub](https://github.com/Rahul-Innv/ai-productivity-skills/issues/new) · [Find another trial](README.md)
+[Record your verdict](../skills/choose-a-method.md#after-you-try-it) · [Find another trial](README.md)

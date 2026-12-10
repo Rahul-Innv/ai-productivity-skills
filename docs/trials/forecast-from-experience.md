@@ -26,4 +26,4 @@ Start a fresh chat with the same prompt, changing the confirmed opening from 9:4
 
 If you share feedback, name the skill and assistant you used. Describe what you tried and what you could do afterward. Use a redacted example suitable for a public issue.
 
-[Share feedback on GitHub](https://github.com/Rahul-Innv/ai-productivity-skills/issues/new) · [Find another trial](README.md)
+[Record your verdict](../skills/forecast-from-experience.md#after-you-try-it) · [Find another trial](README.md)

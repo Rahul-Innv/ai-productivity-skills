@@ -8,6 +8,12 @@ Copy the [chat edition](../../downloads/read-for-use.md) into a fresh conversati
 
 Paste a passage and say what you need to do with it. The assistant asks you to apply it to a case, points to the words that support or change your answer, and changes one detail so you can try again. You can keep a lookup note or a practice card built from the passage.
 
+![Watering notice at 07:30 with an empty tank and a frost warning.](../../docs/images/skills/read-for-use.png)
+
+An empty tank normally permits tap water before 08:00. At 07:30 a frost warning closes the tap. Check the exception before applying the time rule.
+
+[Download the example image](../../docs/images/skills/read-for-use.png?raw=true) · [Download the interactive gallery](../../gallery/index.html?raw=true). Open the HTML file and select **Read for use**.
+
 ## Try it · Can I use this transfer ticket?
 
 Send this prompt with the skill loaded, or describe your own situation.
@@ -21,5 +27,9 @@ Send this prompt with the skill loaded, or describe your own situation.
 - [Skill instructions](../../skills/read-for-use/SKILL.md)
 - [Worked examples and practice cases](../../skills/read-for-use/references/practice.md)
 - [Sources and limits](../../skills/read-for-use/references/evidence.md)
+
+## After you try it
+
+Would you use the result as it stands (**Ready**), use it after a correction (**Revise**), or set it aside (**Hold**)? Note which assistant you used and what led to your verdict. You can keep it private or [share a redacted trial on GitHub](https://github.com/Rahul-Innv/ai-productivity-skills/issues/new?title=Reader+trial%3A+Read+for+use&body=Edition+and+assistant+used%3A+%0AVerdict+%28Ready+%2F+Revise+%2F+Hold%29%3A+%0AWhat+I+tried+and+what+I+could+use+or+needed+to+correct%3A+).
 
 [Browse all Fieldbook skills](README.md)
