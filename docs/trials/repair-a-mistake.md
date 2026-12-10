@@ -2,6 +2,12 @@
 
 **Repair a mistake** · [Open chat edition](../../downloads/repair-a-mistake.md) · [Download install ZIP](../../downloads/repair-a-mistake.zip?raw=true) · [Sources and limits](../../skills/repair-a-mistake/references/evidence.md)
 
+## How it works
+
+Bring the work that went wrong and a way to check the result. The assistant traces the first step where the outcome went off course, helps you fix it, and offers a fresh case that tests the same rule. You can take the corrected work and a check for catching that mistake next time.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > “I'm setting up tables for a family party. Each table seats six. My sheet divides guests by six and drops the decimal. It gives three tables for 19 guests. I can see that somebody would have to stand, but I don't know how to fix the rule. Can you help me repair it?”

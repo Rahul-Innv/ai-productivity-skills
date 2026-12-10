@@ -4,6 +4,10 @@ Help a reader use a passage to do something specific, such as follow a procedure
 
 Copy the [chat edition](../../downloads/read-for-use.md) into a fresh conversation, or [download the skill ZIP](../../downloads/read-for-use.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Paste a passage and say what you need to do with it. The assistant asks you to apply it to a case, points to the words that support or change your answer, and changes one detail so you can try again. You can keep a lookup note or a practice card built from the passage.
+
 ## Try it · Can I use this transfer ticket?
 
 Send this prompt with the skill loaded, or describe your own situation.

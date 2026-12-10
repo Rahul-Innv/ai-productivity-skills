@@ -4,6 +4,10 @@ Help someone correct a specific error and try the same principle on a new case. 
 
 Copy the [chat edition](../../downloads/repair-a-mistake.md) into a fresh conversation, or [download the skill ZIP](../../downloads/repair-a-mistake.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Bring the work that went wrong and a way to check the result. The assistant traces the first step where the outcome went off course, helps you fix it, and offers a fresh case that tests the same rule. You can take the corrected work and a check for catching that mistake next time.
+
 ## Try it · Where will the nineteenth guest sit?
 
 Send this prompt with the skill loaded, or describe your own situation.

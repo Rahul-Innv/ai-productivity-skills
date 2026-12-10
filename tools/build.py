@@ -196,7 +196,12 @@ def reader_pages(skills):
         require(filename.casefold() != "readme.md", f"{slug}: this name is reserved for the library index")
         trial = (ROOT / skill["trial"]).read_text(encoding="utf-8")
         heading = re.search(r"^# (.+)$", trial, re.MULTILINE)
-        prompt = re.search(r"^>[^\n]*(?:\n>[^\n]*)*", trial, re.MULTILINE)
+        method = re.search(r"^## How it works[ \t]*\n(.*?)(?=^#{1,2}[ \t]+|\Z)",
+                           trial, re.MULTILINE | re.DOTALL)
+        require(method and method.group(1).strip(),
+                f"{skill['trial']}: add a nonempty '## How it works' section describing the procedure")
+        prompt_text = trial[:method.start()] + trial[method.end():]
+        prompt = re.search(r"^>[^\n]*(?:\n>[^\n]*)*", prompt_text, re.MULTILINE)
         require(heading and prompt and prompt.group().strip("> \t\n"),
                 f"{skill['trial']}: include a title and a blockquoted opening prompt")
         example = heading.group(1).strip()
@@ -207,6 +212,7 @@ def reader_pages(skills):
             f"Copy the [chat edition](../../{skill['chat']}) into a fresh conversation, "
             f"or [download the skill ZIP](../../{skill['zip']}?raw=true) and "
             "[install it in your assistant](../usage.md).",
+            "## How it works", method.group(1).strip(),
             f"## Try it · {example}",
             "Send this prompt with the skill loaded, or describe your own situation.",
             prompt.group(),

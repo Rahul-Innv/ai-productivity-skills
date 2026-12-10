@@ -2,6 +2,12 @@
 
 **Choose a method** · [Open chat edition](../../downloads/choose-a-method.md) · [Download install ZIP](../../downloads/choose-a-method.zip?raw=true) · [Sources and limits](../../skills/choose-a-method/references/evidence.md)
 
+## How it works
+
+Bring two methods you know and a problem where both seem plausible. The assistant gives you a pair of cases, changes one detail, and asks which method fits each. You leave with a card that pairs one deciding question with the method to use for each answer.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > “I'm helping set up a community supper. Laying the tables takes one volunteer 30 minutes. Putting out signs takes another volunteer 20. Both start at 5 pm, work independently, and the room is ready once both finish. I can add numbers or pick the longer time. I keep choosing the wrong one. Can we practice?”

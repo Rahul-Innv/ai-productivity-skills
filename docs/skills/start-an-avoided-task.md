@@ -4,6 +4,10 @@ Help someone who keeps putting off a specific task identify what happened at the
 
 Copy the [chat edition](../../downloads/start-an-avoided-task.md) into a fresh conversation, or [download the skill ZIP](../../downloads/start-an-avoided-task.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Describe the last time you tried to start and the moment you stopped. The assistant uses that detail to help with a piece of the actual task, such as drafting the message you keep rewriting or working the first calculation. If you need something from another person, you can leave with a request ready to send.
+
 ## Try it · Returning a borrowed tent
 
 Send this prompt with the skill loaded, or describe your own situation.

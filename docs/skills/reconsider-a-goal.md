@@ -4,6 +4,10 @@ Help someone decide whether to keep pursuing a goal, change their approach or sc
 
 Copy the [chat edition](../../downloads/reconsider-a-goal.md) into a fresh conversation, or [download the skill ZIP](../../downloads/reconsider-a-goal.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Describe what you hoped a goal would give you and what pursuing it costs now. The assistant helps you compare ways to keep the part you value, including narrowing the goal, deferring it or stopping. You leave with a decision in your own words or the one question that would help you choose.
+
 ## Try it · Finishing the family recipe binder
 
 Send this prompt with the skill loaded, or describe your own situation.

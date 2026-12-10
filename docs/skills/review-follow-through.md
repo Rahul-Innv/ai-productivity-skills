@@ -4,6 +4,10 @@ Help someone choose a useful check-in for a goal, distinguish doubts about the g
 
 Copy the [chat edition](../../downloads/review-follow-through.md) into a fresh conversation, or [download the skill ZIP](../../downloads/review-follow-through.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Share what you agreed to do, what you actually did, and what happened afterward. The assistant helps you write a factual check-in that gives you credit for the action you took, even if the outcome depended on somebody else. If you want another step, you choose one you can carry out yourself.
+
 ## Try it · Did I keep my promise to the book swap?
 
 Send this prompt with the skill loaded, or describe your own situation.

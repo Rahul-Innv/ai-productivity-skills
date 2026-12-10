@@ -2,11 +2,15 @@
 
 **Improve the next attempt** · [Open chat edition](../../downloads/improve-the-next-attempt.md) · [Download install ZIP](../../downloads/improve-the-next-attempt.zip?raw=true) · [Sources and limits](../../skills/improve-the-next-attempt/references/evidence.md)
 
+## How it works
+
+Describe something you tried, what you hoped would happen, and what you actually observed. The assistant helps you choose one change to try and one result to track. A short before-and-after table keeps your last result beside the plan for your next attempt.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > I taught a card game at our family picnic. I wanted each table to resolve a tie without waiting for me. Four of the six tables called me over to ask who wins a tie. The rule is that the tied player with fewer cards left wins. My printed card says only “highest score wins.” I think I'm bad at teaching games. What should I try next time?
-
-## Try it
 
 Ask the assistant for one adjustment. Try its suggestion with a scrap of paper. Give Jo and Lee eight points each, with Jo holding three cards and Lee holding five. Use the revised instructions to work out the winner. Jo should win. Then write one observation you could realistically collect during the next game, such as how many tables facing a tie resolve it correctly without help. Keep this paper run separate from anything you might later observe with actual players.
 

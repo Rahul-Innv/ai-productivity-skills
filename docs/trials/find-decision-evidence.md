@@ -2,11 +2,15 @@
 
 **Find decision evidence** · [Open chat edition](../../downloads/find-decision-evidence.md) · [Download install ZIP](../../downloads/find-decision-evidence.zip?raw=true) · [Sources and limits](../../skills/find-decision-evidence/references/evidence.md)
 
+## How it works
+
+Describe the choice you face, what you already know, and how soon you need to act. The assistant finds a question whose answer could change your decision and helps you choose a check you can actually do. You get an if–then plan for acting on the result, or a recommendation if you already have enough evidence.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > A birthday slideshow cuts off someone's face on our TV. The original photo shows their whole face. I can re-export the slideshow or try a different TV picture setting. I have the exported video on my laptop and ten minutes before the party. What should I check first?
-
-## Try it
 
 Give the assistant the prompt. Follow its first suggested check on paper. Draw a rectangle for the laptop playing the exported video and one for the TV, paused on the same frame. Sketch two possible results. In one, the face is cropped on both screens. In the other, the face is complete on the laptop and cropped on the TV. Write which action you would try for each. Count how many additional questions you had to answer before you could do this.
 

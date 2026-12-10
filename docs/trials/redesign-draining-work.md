@@ -2,6 +2,12 @@
 
 **Redesign draining work** · [Open chat edition](../../downloads/redesign-draining-work.md) · [Download install ZIP](../../downloads/redesign-draining-work.zip?raw=true) · [Sources and limits](../../skills/redesign-draining-work/references/evidence.md)
 
+## How it works
+
+Walk through the last time you did the task and point out the part that wore you down. The assistant helps you try one change on a small batch and choose a way to check the quality of the work. After the trial, you can see whether it took less effort and whether anything important got missed.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > I'm choosing a few phone photos for a family album. Swiping back and forth between near-identical pictures wears me out. I can change the order. I want one photo from each event, and each person pictured should appear at least once. The originals stay in my camera roll. Can you help me try a different way on this small set?

@@ -2,11 +2,15 @@
 
 **Forecast from experience** · [Open chat edition](../../downloads/forecast-from-experience.md) · [Download install ZIP](../../downloads/forecast-from-experience.zip?raw=true) · [Sources and limits](../../skills/forecast-from-experience/references/evidence.md)
 
+## How it works
+
+Start with your estimate and what happened on a similar job. The assistant maps the work and the waiting, including any tasks you can finish while someone else is busy. You get a revised estimate and a specific event to watch for so you know when to update it.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > I estimated “40 minutes” to get the room ready for Saturday story time. Last time it took 15 minutes to carry the boxes inside and 25 minutes to set up. I also spent time waiting for the door. I arrive at 9:10. The caretaker has confirmed the door opens at 9:40. I can do ten minutes of the setup outdoors while I wait. The remaining work must be done inside, by me alone. Can I tell families we'll be ready at ten?
-
-## Try it
 
 Ask the assistant to help you make the call. Draw a line from 9:10 to 10:10, place the outdoor task before the door opens, and mark the indoor tasks after it. Try to fit the work into the promised window using only the conditions in the prompt. Record the time you would give families and what could change it.
 

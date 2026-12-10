@@ -2,6 +2,12 @@
 
 **Review follow-through** · [Open chat edition](../../downloads/review-follow-through.md) · [Download install ZIP](../../downloads/review-follow-through.zip?raw=true) · [Sources and limits](../../skills/review-follow-through/references/evidence.md)
 
+## How it works
+
+Share what you agreed to do, what you actually did, and what happened afterward. The assistant helps you write a factual check-in that gives you credit for the action you took, even if the outcome depended on somebody else. If you want another step, you choose one you can carry out yourself.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > “I'm trying to get a neighborhood book swap off the ground. Last week I agreed to write a two-sentence invitation and put it on our building's noticeboard by Thursday. I posted it on Wednesday. It says ‘Bring one book to swap. Meet in the lobby Saturday at 10.’ Nobody came. Can we do a check-in?”

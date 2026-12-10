@@ -2,6 +2,12 @@
 
 **Reconsider a goal** · [Open chat edition](../../downloads/reconsider-a-goal.md) · [Download install ZIP](../../downloads/reconsider-a-goal.zip?raw=true) · [Sources and limits](../../skills/reconsider-a-goal/references/evidence.md)
 
+## How it works
+
+Describe what you hoped a goal would give you and what pursuing it costs now. The assistant helps you compare ways to keep the part you value, including narrowing the goal, deferring it or stopping. You leave with a decision in your own words or the one question that would help you choose.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > I started a handwritten recipe binder so my partner could cook our three usual dinners while I work late. I enjoy drawing the headings, but copying every recipe takes most of Sunday. Two dinners are already in there. I have twenty minutes this week. Help me decide what is worth keeping.

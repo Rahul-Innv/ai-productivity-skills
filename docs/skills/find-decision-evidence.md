@@ -4,6 +4,10 @@ Help someone facing a choice identify which missing observation could change the
 
 Copy the [chat edition](../../downloads/find-decision-evidence.md) into a fresh conversation, or [download the skill ZIP](../../downloads/find-decision-evidence.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Describe the choice you face, what you already know, and how soon you need to act. The assistant finds a question whose answer could change your decision and helps you choose a check you can actually do. You get an if–then plan for acting on the result, or a recommendation if you already have enough evidence.
+
 ## Try it · Where did the birthday photo get cropped?
 
 Send this prompt with the skill loaded, or describe your own situation.

@@ -4,6 +4,10 @@ Estimate effort and calendar time for a project using actual outcomes of compara
 
 Copy the [chat edition](../../downloads/forecast-from-experience.md) into a fresh conversation, or [download the skill ZIP](../../downloads/forecast-from-experience.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Start with your estimate and what happened on a similar job. The assistant maps the work and the waiting, including any tasks you can finish while someone else is busy. You get a revised estimate and a specific event to watch for so you know when to update it.
+
 ## Try it · Will the story room be ready at ten?
 
 Send this prompt with the skill loaded, or describe your own situation.

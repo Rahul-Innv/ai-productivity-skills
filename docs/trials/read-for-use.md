@@ -2,6 +2,12 @@
 
 **Read for use** · [Open chat edition](../../downloads/read-for-use.md) · [Download install ZIP](../../downloads/read-for-use.zip?raw=true) · [Sources and limits](../../skills/read-for-use/references/evidence.md)
 
+## How it works
+
+Paste a passage and say what you need to do with it. The assistant asks you to apply it to a case, points to the words that support or change your answer, and changes one detail so you can try again. You can keep a lookup note or a practice card built from the passage.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > “I have to explain to my dad when he'll need a second bus fare. The notice says, ‘Your first tap starts a 90-minute window. You can board another city bus during that window on the same fare. A transfer does not restart the clock. Airport shuttles charge a separate fare.’ He first taps at 08:10, then boards another city bus at 09:20. Can you help me work it out?”

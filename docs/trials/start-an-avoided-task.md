@@ -2,6 +2,12 @@
 
 **Start a task you keep putting off** · [Open chat edition](../../downloads/start-an-avoided-task.md) · [Download install ZIP](../../downloads/start-an-avoided-task.zip?raw=true) · [Sources and limits](../../skills/start-an-avoided-task/references/evidence.md)
 
+## How it works
+
+Describe the last time you tried to start and the moment you stopped. The assistant uses that detail to help with a piece of the actual task, such as drafting the message you keep rewriting or working the first calculation. If you need something from another person, you can leave with a request ready to send.
+
+## Try it
+
 Copy the chat edition into a fresh conversation, or install the ZIP. Send the opening prompt below.
 
 > I borrowed my neighbor's tent months ago. It's clean, packed and by the door. Three times I've opened our chat to arrange the return. Each time I rewrite the apology and close the chat. I could bring it over Saturday at ten or Sunday at four. Help me get this moving.

@@ -4,6 +4,10 @@ Review a completed attempt against its original aim, distinguish observed events
 
 Copy the [chat edition](../../downloads/improve-the-next-attempt.md) into a fresh conversation, or [download the skill ZIP](../../downloads/improve-the-next-attempt.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Describe something you tried, what you hoped would happen, and what you actually observed. The assistant helps you choose one change to try and one result to track. A short before-and-after table keeps your last result beside the plan for your next attempt.
+
 ## Try it · Why did players keep asking about ties?
 
 Send this prompt with the skill loaded, or describe your own situation.

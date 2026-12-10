@@ -4,6 +4,10 @@ Help someone change how a recurring task is done when repetition, little choice,
 
 Copy the [chat edition](../../downloads/redesign-draining-work.md) into a fresh conversation, or [download the skill ZIP](../../downloads/redesign-draining-work.zip?raw=true) and [install it in your assistant](../usage.md).
 
+## How it works
+
+Walk through the last time you did the task and point out the part that wore you down. The assistant helps you try one change on a small batch and choose a way to check the quality of the work. After the trial, you can see whether it took less effort and whether anything important got missed.
+
 ## Try it · Picking photos for a family album
 
 Send this prompt with the skill loaded, or describe your own situation.
